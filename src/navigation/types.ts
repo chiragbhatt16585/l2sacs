@@ -1,0 +1,35 @@
+export type TabName = 'Dashboard' | 'Cpes' | 'Olts' | 'Alerts' | 'More';
+
+export type RootStackParamList = {
+  Server: undefined;
+  Login: undefined;
+  Dashboard: undefined;
+  Cpes: undefined;
+  Olts: undefined;
+  Alerts: undefined;
+  More: undefined;
+  CpeDetail: { serverId: string; deviceId: string };
+  OnuList: undefined;
+  OnuDetail: { id: string };
+  OltList: undefined;
+  OltDetail: { id: string };
+  SwitchList: undefined;
+  SwitchDetail: { id: string };
+  ConnectedDevices: undefined;
+  Reports: undefined;
+  Delivery: undefined;
+  Tasks: undefined;
+  Firmware: undefined;
+  Support: undefined;
+  Setup: undefined;
+  Retention: undefined;
+  AcsSetup: undefined;
+  PollHealth: undefined;
+  OltSetup: undefined;
+  SwitchSetup: undefined;
+  AlertRules: undefined;
+  AlertChannels: undefined;
+  Escalation: undefined;
+  Admins: undefined;
+  ChangePassword: undefined;
+};
